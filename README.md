@@ -142,6 +142,7 @@ See [.env.example](.env.example) for all available settings. When running the Ru
 
 - [Match authority guide](docs/match-authority.md) — permissions, keys, and signed match commands.
 - [Game client contract](docs/game-client-contract.md) — API payloads, reconnect behavior, and engine examples.
+- [Mordhau integration plan](docs/mordhau-integration.md) — feasibility checks and staged work for a community-server queue.
 - [Load testing guide](docs/load-testing.md) — repeatable performance scenarios and profiling.
 
 ## For contributors
